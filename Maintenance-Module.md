@@ -3,7 +3,7 @@ This module has four data access layer classes and domain layer classes. These a
 2. Maintenance Order
 3. Maintenance Schedule
 4. Maintenance
-It has a Maintenance a Model and Service class responsible for implementing the following methods and some of the code snippets is included below.
+- It has a Maintenance a Model and Service class responsible for implementing the following methods and some of the code snippets is included below.
 + Add a Maintenance Request
 + Add Maintenance Order
 + Add Maintenance Schedule
@@ -44,7 +44,7 @@ It has a Maintenance a Model and Service class responsible for implementing the 
 ```
 + Calculates Down Time for a Facility in days by calculating the actual maintenance start and end dates
 ```
-//Calculate down time for a facility in millisecond
+//Calculate down time for a facility in days
 	public long MaintenanceDownTimeFacility(String roomID) {
 		long days = 0;
 		try {
