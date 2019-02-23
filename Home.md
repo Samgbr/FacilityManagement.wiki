@@ -11,11 +11,11 @@ First we as a developer analyzed the data that need to be captured based on the 
 5. A Facility before use an Employee or Managers Reserve and the Use it.
 ## Modules
 The application is designed into four modules. These are:
-+ Facility Module
+### Facility Module
 This module is responsible for capturing Facility data including address and it phone catalog.
-+ Inspection Module
+### Inspection Module
 Each Facility Inspections will be handled in this module
-+ Maintenance Module
+### Maintenance Module
 Maintenance Request, Order, Schedule and Actual Maintenance Activity is stored and tracked by its status.
-+ Reserve and Use Module
+### Reserve and Use Module
 Room Reservation and Usage captured and stored with each reservation status.
