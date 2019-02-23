@@ -49,3 +49,4 @@ Links:
 + [Home](https://github.com/Samgbr/FacilityManagement/wiki)
 + [Facility Module](https://github.com/Samgbr/FacilityManagement/wiki/Facility-Module)
 + [Maintenance Module](https://github.com/Samgbr/FacilityManagement/wiki/Maintenance-Module)
++ [Reserve and Use Module](https://github.com/Samgbr/FacilityManagement/wiki/Reserve-and-Use-Module)
