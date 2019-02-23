@@ -66,4 +66,4 @@ Links:
 + [Home](https://github.com/Samgbr/FacilityManagement/wiki)
 + [Facility Module](https://github.com/Samgbr/FacilityManagement/wiki/Facility-Module)
 + [Inspection Module](https://github.com/Samgbr/FacilityManagement/wiki/Inspection-Module)
-+ [Reserve and Use](https://github.com/Samgbr/FacilityManagement/wiki/Maintenance-Module)
++ [Reserve and Use](https://github.com/Samgbr/FacilityManagement/wiki/Reserve-and-Use-Module)
