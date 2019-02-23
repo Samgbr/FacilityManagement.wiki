@@ -2,7 +2,7 @@
 This is a detail documentation regarding the application features and functionalities.
 ## Purpose
 The main aim of the Application captures and tracks Facility data, its inspection, maintenance activities and its facility reservation and usage for a company. We assume this application is used for Company internal business use. 
-## How it is Implemented
+## How Implemented
 First we as a developer analyzed the data that need to be captured based on the requirement specification document provided. The following are our findings:
 1. A Facility is a Building, Manufacturing Space, Warehouse, etc. for a company that has Rooms inside it.
 2. A Facility has more than one phone numbers but each Facility has a specific Address.
