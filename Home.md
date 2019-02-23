@@ -20,7 +20,7 @@ Maintenance Request, Order, Schedule and Actual Maintenance Activity is stored a
 ### Reserve and Use Module
 Room Reservation and Usage captured and stored with each reservation status.
 
-
+This are the links to each modules wiki page.
 + [Facility Module](https://github.com/Samgbr/FacilityManagement/wiki/Facility-Module)
 + [Inspection Module](https://github.com/Samgbr/FacilityManagement/wiki/Inspection-Module)
 + [Maintenance Module](https://github.com/Samgbr/FacilityManagement/wiki/Maintenance-Module)
