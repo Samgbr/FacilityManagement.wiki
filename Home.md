@@ -25,4 +25,4 @@ This are the links to each modules wiki page.
 + [Inspection Module](https://github.com/Samgbr/FacilityManagement/wiki/Inspection-Module)
 + [Maintenance Module](https://github.com/Samgbr/FacilityManagement/wiki/Maintenance-Module)
 + [Reserve and Use Module](https://github.com/Samgbr/FacilityManagement/wiki/Reserve-and-Use-Module)
-+ [Spring Wiring]()
++ [Spring Wiring](https://github.com/Samgbr/FacilityManagement/wiki/Spring-Wiring)
