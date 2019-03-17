@@ -12,6 +12,7 @@ String selectQuery = "SELECT Description,COUNT(*) AS Rate from maintenancereq wh
 String selectQuery = "SELECT RoomID,COUNT(*) AS UsageRate from inuse where RoomID='" + roomID +"' GROUP BY RoomID HAVING count(RoomID)";
 ```
 Links:
++ [Home](https://github.com/Samgbr/FacilityManagement/wiki)
 + [Facility Module](https://github.com/Samgbr/FacilityManagement/wiki/Facility-Module)
 + [Inspection Module](https://github.com/Samgbr/FacilityManagement/wiki/Inspection-Module)
 + [Maintenance Module](https://github.com/Samgbr/FacilityManagement/wiki/Maintenance-Module)
