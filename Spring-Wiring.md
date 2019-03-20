@@ -131,8 +131,6 @@ User Initiated Maintenance Request
 		request.setRequestID(requestID);
 		request.setDescription("Chair Broken");
 		request.setRequestDate("2019/02/18");
-		request.setUserID(user.getUserID());
-		request.setRoomID(roomID2);
 ```
 User Initiated Facility Reservation
 ```
@@ -140,8 +138,6 @@ Reserve reserve = user.getReserve();
 		reserve.setReserveID(reserveID);
 		reserve.setDateFrom("2019/03/01");
 		reserve.setDateTo("2019/03/15");
-		reserve.setUserID(user.getUserID());
-		reserve.setRoomID(roomID2);
 		reserve.setrStatus("Reserved");
 ```
 Links:
